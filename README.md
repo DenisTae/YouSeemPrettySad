@@ -1,4 +1,4 @@
-# YOU SEEM PRETTY SAD
+# YOU SEEM PRETTY Sad 
 
 **Videojuego 3D narrativo con toques de terror psicológico, hecho en Unity 6 y jugable en el navegador (WebGL).** Proyecto final de Game Development.
 
