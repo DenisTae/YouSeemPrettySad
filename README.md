@@ -4,6 +4,8 @@
 
 ### 💜 jugar ahora → **[denistae.github.io/YouSeemPrettySad](https://denistae.github.io/YouSeemPrettySad/)** 🩷
 
+📄 **documentos:** [GED · evaluación final (Word)](docs/GED_YouSeemPrettySad.docx) · [documento de diseño GDD (PDF)](docs/Documento_de_diseno_YSPS.pdf)
+
 ![Unity 6](https://img.shields.io/badge/unity-6-5b1fa8?style=for-the-badge&logo=unity&logoColor=white)
 ![WebGL](https://img.shields.io/badge/webgl-jugable%20en%20el%20navegador-c13bb0?style=for-the-badge)
 ![Procedural](https://img.shields.io/badge/100%25-procedural-ff4fa3?style=for-the-badge)
@@ -75,8 +77,18 @@ Una noche abre su diario. Cada recuerdo que guardó para no sentirse sola se con
 ├── codigo/        Scripts C# del juego (escenas, niveles, audio, interfaz, herramientas de Editor)
 ├── img/           Capturas, ilustraciones de escenarios y el arte de este README
 ├── trailer/       Tráiler del juego (MP4, 61 s)
-└── docs/          Documento de diseño actualizado y evidencias del Hito 6 (PDF)
+└── docs/          GED de la evaluación final (Word), documento de diseño y evidencias del Hito 6 (PDF)
 ```
+
+## ✧ documentos
+
+| documento | formato | descarga |
+|---|:-:|---|
+| **GED · evaluación final** (GDD, evidencias, hitos y guion de defensa) | Word | [docs/GED_YouSeemPrettySad.docx](docs/GED_YouSeemPrettySad.docx) |
+| **Documento de diseño (GDD)** | PDF | [docs/Documento_de_diseno_YSPS.pdf](docs/Documento_de_diseno_YSPS.pdf) |
+| Evidencias del Hito 6 | PDF | [docs/Hito6_Evidencias_YSPS.pdf](docs/Hito6_Evidencias_YSPS.pdf) |
+
+En la página web los documentos están solo para descargar.
 
 ## ✧ cómo se exportó a la web
 
